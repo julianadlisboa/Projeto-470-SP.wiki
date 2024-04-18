@@ -8,13 +8,13 @@
 ### 
 
 # Fases
-### Fase1: Bryan e Gabriel T.
+Fase1: Bryan e Gabriel T.
 Demonstra a proposta do jogo e trazer a tona os assassinatos e o início da apresentação dos personagens principais e as possíveis vítimas. Se passa no Beco do Batman.
-### Fase2: Juliana e Amanda
+Fase2: Juliana e Amanda
 
-### Fase3: Bryan e Gabriel T.
+Fase3: Bryan e Gabriel T.
 
-### Fase4: Juliana e Amanda
+Fase4: Juliana e Amanda
 
-### Fase5 (bônus): Amanda, Bryan, Gabriel T. e Juliana
+Fase5 (bônus): Amanda, Bryan, Gabriel T. e Juliana
 
