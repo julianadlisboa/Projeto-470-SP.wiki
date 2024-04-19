@@ -2,4 +2,21 @@
 
 - Lança Perfume - Rita lee
 - Erva Venenosa - Rita lee
--
+- Péricles
+- Trem das onze - Adoniran Barbosa
+- Luisa sonza
+- Gal costa
+
+# Filmes
+
+- Uma Cilada Para Roger Rabbit
+- Deu a louca na chapeuzinho
+- Zootopia
+
+# jogos
+
+- Amor doce
+- Papers Please
+- Backbone
+- That’s not my neighbor
+- Ace attorney
