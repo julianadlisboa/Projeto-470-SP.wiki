@@ -1,23 +1,33 @@
 # Obrigatórios
 
-Capivara - Detetive Sam Paolo (personagem principal-safe)
+Capivara - Detetive Sam Paolo 
+(personagem principal-safe)
 
-Sagui - Saguitage ( dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito)
+Sagui - Saguitage 
+( dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito)
 
-Pombo - Richarlisson ( ajudante do Sam Paolo / mensageiro, entrega mensagens e informações mais rápido - safe)
+Pombo - Richarlisson 
+( ajudante do Sam Paolo / mensageiro, entrega mensagens e informações mais rápido - safe)
 
-Tamanduá - Fausto Bandeira ( rastreador / astrônomo, tem pistas de como encontrar o assassino até o autódromo por meio das constelações - morto )
+Tamanduá - Fausto Bandeira 
+( rastreador / astrônomo, tem pistas de como encontrar o assassino até o autódromo por meio das constelações - morto )
 
-Gato Morisco - Gata Negrini ( backing vocal / bartender / informante que sempre pede algo em troca por sua informações- suspeito)
+Gato Morisco - Gata Negrini 
+( backing vocal / bartender / informante que sempre pede algo em troca por sua informações- suspeito)
 
-Jabuti - Chico Jabuti ( assassino, tem o objetivo de matar os animais porque/ faxineiro - suspeito)
+Jabuti - Chico Jabuti 
+( assassino, tem o objetivo de matar os animais porque/ faxineiro - suspeito)
 
-Tatu - Sr e Sra Yoki ( casal escavador, são especialistas em escavar informações enterradas e segredos ocultos, por isso são mortos - mortos)
+Tatu - Sr e Sra Yoki 
+( casal escavador, são especialistas em escavar informações enterradas e segredos ocultos, por isso são mortos - mortos)
 
 # Extras
 
-Porco - Delegado Toucinho ( entrega o caso de investigação / fica na delegacia para receber as pistas - safe)
+Porco - Delegado Toucinho 
+( entrega o caso de investigação / fica na delegacia para receber as pistas - safe)
 
-Rato - Mano mouse ( informante das ruas, fornece informações cruciais sobre os acontecimentos locais / -suspeito ) 
+Rato - Mano mouse 
+( informante das ruas, fornece informações cruciais sobre os acontecimentos locais / -suspeito ) 
 
-Sucuri - Rita Suculee ( cantora / testemunha - suspeita)
+Sucuri - Rita Suculee 
+( cantora / testemunha - suspeita)
