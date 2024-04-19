@@ -15,7 +15,7 @@ Fase1: Bryan e Gabriel T.
 
 Fase2: Bryan e Gabriel T.
 
-Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu principal suspeito, um Sagui, conhecido como Saguitage o chefão dos saguis. 
+Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu principal suspeito, um Sagui, conhecido como Saguitage o chefão dos saguis. Essa fase se passa na famosa cidade dos saguis (cidade da criança), que foi abandonada e se tornou atual base do bonde dos saguis, um grupo que está envolvido com alguns crimes, chegando lá nosso protagonista começa a investigar o local e recebe uma ligação de mais um assassinato, dessa vez no planetário.
  
 
 Fase3: Juliana e Amanda
