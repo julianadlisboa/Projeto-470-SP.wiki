@@ -2,22 +2,22 @@
 
 Capivara - Detetive Sam Paolo
 
-Sagui - Saguitage
+Sagui - Saguitage ( dono da gangue / codificador )
 
-Pombo - Richarlisson
+Pombo - Richarlisson ( ajudante do Sam Paolo / mensageiro )
 
-Tamanduá - Fausto Bandeira
+Tamanduá - Fausto Bandeira ( rastreador / astrônomo )
 
-Gato Morisco - Gata Negrini
+Gato Morisco - Gata Negrini ( backing vocal / bartender )
 
-Jabuti - Chico Jabuti
+Jabuti - Chico Jabuti ( assassino/ faxineiro)
 
-Tatu - Sr e Sra Yoki
+Tatu - Sr e Sra Yoki ( casal escavador )
 
 # Extras
 
-Porco - Delegado Toucinho
+Porco - Delegado Toucinho 
 
-Rato - Filipe Rate 
+Rato - Mano mouse ( suspeito ) 
 
-Sucuri - Rita Suculee
+Sucuri - Rita Suculee ( cantora / suspeita)
