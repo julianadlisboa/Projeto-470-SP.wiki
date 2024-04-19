@@ -26,3 +26,4 @@ Fase4: Juliana e Amanda
 
 Fase5 (bônus): Amanda, Bryan, Gabriel T. e Juliana
 
+ Nessa fase iremos terminar o jogo apontando o verdadeiro assassino, interrogando todos os suspeitos finais e decidindo que é o verdadeiro criminoso.
