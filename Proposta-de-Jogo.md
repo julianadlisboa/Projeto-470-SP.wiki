@@ -9,13 +9,16 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 # Fases
 Fase1: Bryan e Gabriel T.
+
  Demonstra a proposta do jogo e traz a tona os assassinatos e o início da apresentação dos personagens principais e as possíveis vítimas. O delegado Toucinho passa um caso de assassinato para o detetive Sam Paolo, onde um casal de tatus (Sr e Sra Yoki) foram mortos no Beco do Batman, as vitimas estavam com diversas marcas de agressão e afogamento. As pistas encontradas serão: pelo de sagui. Local do crime: banheiro do bar
 
 
-Fase2: Juliana e Amanda
+Fase2: Bryan e Gabriel T.
+
+Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu principal suspeito, um Sagui, conhecido como Saguitage o chefão dos saguis. 
  
 
-Fase3: Bryan e Gabriel T.
+Fase3: Juliana e Amanda
  
 
 Fase4: Juliana e Amanda
