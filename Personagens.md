@@ -18,4 +18,7 @@ Tatu - Sr e Sra Yoki
 
 Porco - Delegado Toucinho
 
-Rato - Julirata
+Rato - Filipe Rate 
+
+Sucuri - Rita Suculee
+
