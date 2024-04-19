@@ -1,4 +1,4 @@
-# Obrigatórios:
+# Obrigatórios
 
 Capivara - Detetive Sam Paolo
 
@@ -6,14 +6,16 @@ Sagui - Saguitage
 
 Pombo - Richarlisson
 
-Tamanduá - 
+Tamanduá - Fausto Bandeira
 
-Gato Morisco -
+Gato Morisco - Gata Negrini
 
-Jabuti -
+Jabuti - Chico Jabuti
 
-# Extras:
+Tatu - Sr e Sra Yoki
+
+# Extras
 
 Porco - Delegado Toucinho
 
-Rato - 
+Rato - Julirata
