@@ -13,7 +13,7 @@
 - Deu a louca na chapeuzinho
 - Zootopia
 
-# jogos
+# Jogos
 
 - Amor doce
 - Papers Please
