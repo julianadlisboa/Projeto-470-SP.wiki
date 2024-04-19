@@ -2,6 +2,8 @@
 Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar os mistérios, através dos olhos do protagonista Sam (Samuel) Paolo, A capivara. Sendo um jogo de Suspense investigativo iremos focar no solucionamento de 4 casos de assassinatos com locais e animais Paulistanos, entre eles: Autódromo de Interlagos, Cidade da Criança, Beco do Batman, Planetário e animais como, Gato mourisco, Capivara, Pombos, Tamanduá-Bandeira, Tatu, Jabuti e Saguis.
 
 # Roteiro
+ Em uma visão fictícia da cidade de São Paulo, nosso protagonista Sam Paolo uma capivara detetive tenta solucionar uma serie de casos ao redor de diversos lugar históricos onde ele irá conhecer figuras marcantes da cidade como, Rita Lee, Ayrton Senna, Alessandra Negrini.
+ Os casos começaram no meio de agosto, onde nosso protagonista mandado pelo delegado Toucinho, um porco ranzinza que manda Sam Paolo investigar um Serial Killer no Beco do Batman, os mistérios que Sam Paolo vai encontrar só sua investigação dirá, escolhas e conversas com cada um dos personagens mostrará novas dicas para a solução do caso.
 
 
 # Fases
