@@ -29,5 +29,8 @@ Porco - Delegado Toucinho
 Rato - Mano mouse 
 ( informante das ruas, fornece informações cruciais sobre os acontecimentos locais / -suspeito ) 
 
+Cachorro - Buck Senna
+( famoso piloto de formula cão, na fase 4 encontramos ele e o salvamos, mas perdemos o assassino)
+
 Sucuri - Rita Suculee 
 ( cantora / testemunha - suspeita)
