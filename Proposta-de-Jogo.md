@@ -24,7 +24,7 @@ Fase3: Juliana e Amanda
 
 Fase4: Juliana e Amanda
 
- Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um rato chamado Rayton Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Rayton que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
+ Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
 
 Fase5 (bônus): Amanda, Bryan, Gabriel T. e Juliana
 
