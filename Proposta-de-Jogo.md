@@ -24,6 +24,7 @@ Fase3: Juliana e Amanda
 
 Fase4: Juliana e Amanda
 
+ Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um pombo 
 
 Fase5 (bônus): Amanda, Bryan, Gabriel T. e Juliana
 
