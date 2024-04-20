@@ -1,10 +1,9 @@
-# Musicas
+# Músicas
 
-- Lança Perfume - Rita lee
-- Erva Venenosa - Rita lee
+- Lança Perfume - Rita Lee
+- Erva Venenosa - Rita Lee
 - Péricles
 - Trem das onze - Adoniran Barbosa
-- Luisa sonza
 - Gal costa
 - Sabotage
 
