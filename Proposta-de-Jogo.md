@@ -20,6 +20,7 @@ Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu 
 
 Fase3: Juliana e Amanda
  
+ Sam Paolo descobre que os tatus eram especialistas em escavar segredos enterrados, e haviam descoberto algo crucial sobre o assassino antes de serem mortos. Ele encontra um mapa estelar elaborado por Fausto Bandeira, que indica um padrão estranho nas constelações, sugerindo locais específicos onde o assassino pode agir em seguida. Enquanto tenta decifrar o significado do mapa estelar, ele enfrenta desafios no próprio ambiente do planetário, incluindo  armadilhas e pistas falsas deixadas pelo assassino.
 
 Fase4: Juliana e Amanda
 
