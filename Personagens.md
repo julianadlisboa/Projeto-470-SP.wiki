@@ -34,6 +34,9 @@
 - (backing vocal / bartender / informante que sempre pede algo em troca por sua informações- suspeito)
 - Gata Negrini é uma linda gata que trabalha como bartender no beco do Batman ela usa um lindo vestido de uma cor roxa escura, misteriosa e sedutora seu olhar vermelho demonstra serenidade e paixão (Olhos da Alessandra Negrini) suas cores são roxas e vermelho.
 
+![gata negrine](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d77ec0d1-ff7c-48da-bbe7-c168e0e30c07)
+
+
 ## Jabuti - Chico Jabuti 
 - (assassino, tem o objetivo de matar os animais / faxineiro - suspeito)
 - Faxineiro no beco do batman é um senhor que representa a cor branca simbolizando paz, limpeza e pureza, as roupas são simples de faxineiro, mas por traz dessa paz e pureza esconde um grande assassino
