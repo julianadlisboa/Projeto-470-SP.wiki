@@ -18,7 +18,7 @@
 ## Jabuti - Chico Jabuti 
 - (assassino, tem o objetivo de matar os animais porque/ faxineiro - suspeito)
 
-Tatu - Sr e Sra Ikoy
+## Tatu - Sr e Sra Ikoy
 - (casal escavador, são especialistas em escavar informações enterradas e segredos ocultos, por isso são mortos - mortos)
 
 # Extras
