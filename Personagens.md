@@ -17,7 +17,7 @@
 
 
 ![richas](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/3c2fa2b0-8a34-456d-9666-6519765bc174)
-12b5602)
+
 
 
 ## Tamanduá - Fausto Bandeira 
