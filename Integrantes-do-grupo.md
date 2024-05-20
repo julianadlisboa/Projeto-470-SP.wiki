@@ -1,11 +1,13 @@
-Amanda Meneghin Pavarini 
+## formação original
+- Amanda Meneghin Pavarini 
 
-Bryan Henrique Gomes Rocha
+- Bryan Henrique Gomes Rocha
 
-Gabriel Toledo Duarte
+- Gabriel Toledo Duarte
 
-Juliana Dantas Lisboa
+- Juliana Dantas Lisboa
 
-Caua Magalhães Leão 
+## Novos integrantes
+- Cauã Magalhães Leão 
 
-Lucas CArvalho Meira
+- Lucas Carvalho Meira
