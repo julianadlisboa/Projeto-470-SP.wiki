@@ -4,7 +4,8 @@
 - (personagem principal-safe) 
 - Sam Paolo é um bom detetive e sempre está com esperança nós olhos, é levemente barrigudinho e usa roupas amarronzadas com detalhes verdes que simbolizam a esperança de achar sempre os culpados.
 
-![sao paolo](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/2bc62544-3001-46ef-87a7-5f6fde24c0de)
+![sao paolo](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/f6530fc6-6e82-4900-b5ba-92d73dd706d8)
+
 
 ## Sagui - Saguitage 
 - (dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito) 
@@ -14,14 +15,17 @@
 - (ajudante do Sam Paolo / mensageiro, entrega mensagens e informações mais rápido - safe) 
 - Richarlisson é o ajudante de Sam Paolo e geralmente tenta imitar as ações dele, ele é um pombo com um grande bico seu porte físico é magro e suas roupas são parecidas com as de Sam Paolo diferenciado apenas na forma da gravata e na cor que é laranja para simbolizar vitalidade. 
 
-![pombo](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d8dff4be-34d1-4e1b-b959-e84e112b5602)
+
+![richas](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/3c2fa2b0-8a34-456d-9666-6519765bc174)
+12b5602)
 
 
 ## Tamanduá - Fausto Bandeira 
 - (rastreador / astrônomo, tem pistas de como encontrar o assassino até o autódromo por meio das constelações - morto )
 - Fausto Bandeira é bem enchidinho ele usa um monóculo e uma roupa bem trabalhada com bolsos cheios de blocos de anotações, ele usa um grande relógio no pulso direito com detalhes de coloração cinza sendo um personagem neutro que sempre ágil como alguém bem estável. 
 
-![fausto](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/a707be38-c821-473c-8c09-4f7fc57046aa)
+![fausto](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/f5983728-46cf-43a0-8fd3-dcb58bc3c878)
+
 
 ## Gato Morisco - Gata Negrini 
 - (backing vocal / bartender / informante que sempre pede algo em troca por sua informações- suspeito)
@@ -31,7 +35,8 @@
 - (assassino, tem o objetivo de matar os animais / faxineiro - suspeito)
 - Faxineiro no beco do batman é um senhor que representa a cor branca simbolizando paz, limpeza e pureza, as roupas são simples de faxineiro, mas por traz dessa paz e pureza esconde um grande assassino
 
-![jabuti](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/16bab449-e7cf-4bda-8239-2eccdc4c0b60)
+![chico](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/74cdc3d7-5ad6-433d-8e02-85687b499a6a)
+
 
 
 ## Tatu - Sr e Sra Ikoy
@@ -45,20 +50,22 @@
 - (entrega o caso de investigação / fica na delegacia para receber as pistas - safe)
 - Delegado de policia respeitado e confiante sua cor é azul adora fazer gracinhas durante o trabalho(piadas de tio), ele usa roupas formais, suspensório gravata e camisa, a camisa é um azul claro a calça preta lisa, suspensório e e gravata da cor laranja pêssego. Detalhe ele tem um cavanhaque ele tem heterocromia e seus olhos são das cores azul e castanho.
 
-![porcao](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/a7eb55b7-0a54-4fd2-8734-c42c59ce0251)
+![toucinho](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/b3e814e4-4697-48ff-b53b-faee805ac447)
 
 
 ## Rato - Mano Mouse 
 - (informante das ruas, fornece informações cruciais sobre os acontecimentos locais / -suspeito ) 
 - Um rato com pinta de malandro sua cor é amarelo ele ajuda o jogador com o tutorial da primeira fase, seus trajes de roqueiro trazem uma discrepância com um juliet da cor amarela que ele usa. Ele é um rato branco, sua cauda e orelha são da cor rosa.
 
-![mn mouse](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/dff4f07d-5bec-45ce-a60f-08a077a79ef1)
+![mn mouse](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/acc000bb-e66b-4a3c-b7ca-6982b8a4d8f0)
+
 
 ## Cachorro - Buck Senna
 - (famoso piloto de formula cão, na fase 4 encontramos ele e o salvamos, mas perdemos o assassino)
 - É um cão muito famoso como piloto de F1 que é atacado durante a fase 4, ele usa jaquetas de corrida da cor vermelha, cor que representa sua personalidade corajosa e força de vontade.
 
-![buck senna](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/55afceee-d0cf-4ced-9341-39296bfb6dbf)
+![buck senna](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0917f15b-5a5d-46a8-b7d3-4dc30f6521b3)
+
 
 ## Sucuri - Rita Suculee 
 - (cantora / testemunha - suspeita)
