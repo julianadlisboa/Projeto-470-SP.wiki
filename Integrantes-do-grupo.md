@@ -7,7 +7,7 @@
 
 - Juliana Dantas Lisboa
 
-## Novos integrantes
+## Novos integrantes/ disigners dos personagens
 - Cauã Magalhães Leão 
 
 - Lucas Carvalho Meira
