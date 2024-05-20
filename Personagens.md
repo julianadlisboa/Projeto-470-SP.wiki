@@ -43,6 +43,8 @@
 - (casal escavador, são especialistas em escavar informações enterradas e segredos ocultos, por isso são mortos - mortos)
 - O casal Ikoy tem como cor tema de suas roupas o vermelho que mostra a paixão entre os dois, as vestimenta da Senhora Ikoy é um vestido vermelho de bolinhas enquanto o do senhor Ikoy é um camiseta polo vermelha.
 
+![casal yoki](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/28861a4f-462a-4497-84ab-dce22859c983)
+
 
 # Extras
 
