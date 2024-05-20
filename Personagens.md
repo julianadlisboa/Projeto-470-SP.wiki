@@ -11,6 +11,9 @@
 - (dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito) 
 - Saguitage e líder de uma gangue ele é suspeito trazendo sempre um ar de podridão/morte em sua forma de agir, ele é magro e usa roupas chiques, ele tem um dente de ouro e um cabelo com diversas pontas, sua cor é a preta simbolizando a morte que segue sua vida. 
 
+![sagui](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/70edd3b2-638f-4d79-84e5-58000e8dae72)
+
+
 ## Pombo - Richarlisson 
 - (ajudante do Sam Paolo / mensageiro, entrega mensagens e informações mais rápido - safe) 
 - Richarlisson é o ajudante de Sam Paolo e geralmente tenta imitar as ações dele, ele é um pombo com um grande bico seu porte físico é magro e suas roupas são parecidas com as de Sam Paolo diferenciado apenas na forma da gravata e na cor que é laranja para simbolizar vitalidade. 
