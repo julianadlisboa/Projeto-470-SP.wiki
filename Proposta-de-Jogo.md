@@ -32,7 +32,7 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 
 
-Fase4: Juliana e Lucas C.
+## Fase 4: Juliana e Lucas C.
 
 - Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
 
