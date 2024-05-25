@@ -12,7 +12,8 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 - Demonstra a proposta do jogo e traz a tona os assassinatos e o início da apresentação dos personagens principais e as possíveis vítimas. O delegado Toucinho passa um caso de assassinato para o detetive Sam Paolo, onde um casal de tatus (Sr e Sra Yoki) foram mortos no Beco do Batman, as vitimas estavam com diversas marcas de agressão e afogamento. As pistas encontradas serão: pelo de sagui. Local do crime: banheiro do bar
 
-![7f352637-9a85-45e8-b614-e2885c0de731](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/f6884fd8-7b30-47f3-9f4a-b73f80bce771)
+![8c0b0c86-9c8c-4c49-93fc-b8fc43715ac4](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/2ce2332a-321f-41bb-9489-0b053ba4764f)
+
 
 
 
@@ -21,14 +22,16 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 - Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu principal suspeito, um Sagui, conhecido como Saguitage o chefão dos saguis. Essa fase se passa na famosa cidade dos saguis (cidade da criança), que foi abandonada e se tornou atual base do bonde dos saguis, um grupo que está envolvido com alguns crimes, chegando lá nosso protagonista começa a investigar o local e recebe uma ligação de mais um assassinato, dessa vez no planetário.
 
  
-![6cd13222-6bef-4307-a919-d74e3f38d3ef](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/758d40b8-2cd4-4720-89da-271e02489452)
+![8359782d-cac1-4fe9-b553-15b172db05a2](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/a945eaa7-e2bb-4f78-9079-3090e7ce7371)
+
 
 
 ## Fase 3: Juliana e Lucas C.
  
 - Sam Paolo descobre que os tatus eram especialistas em escavar segredos enterrados, e haviam descoberto algo crucial sobre o assassino antes de serem mortos. Ele encontra um mapa estelar elaborado por Fausto Bandeira, que indica um padrão estranho nas constelações, sugerindo locais específicos onde o assassino pode agir em seguida. Enquanto tenta decifrar o significado do mapa estelar, ele enfrenta desafios no próprio ambiente do planetário, incluindo  armadilhas e pistas falsas deixadas pelo assassino.
 
-![7ef72577-d37f-493b-a909-e1f735d2d02b](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/9309268f-ce8d-457a-b4f9-93737e8ad78e)
+![3b223386-8dd1-45f9-8388-c7b472b0ca07](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/08fc4395-febe-45dc-9449-dfdc01dde8b5)
+
 
 
 
@@ -36,7 +39,8 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 - Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
 
-![f9f112bf-2ea4-4269-8577-25da2cbd9e4a](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/bf7d9b7e-8989-4c57-8922-c4d3741e24ec)
+![f5467bdf-9bf0-4b2a-ac81-842d7b131f9c](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/2ec52acd-cfcf-4b37-b2cc-d497027ee376)
+
 
 
 ## Fase 5 (bônus): Bryan, Cauã M; Juliana e Lucas C.
