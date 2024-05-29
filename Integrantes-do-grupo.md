@@ -1,9 +1,11 @@
 ## formação original
-- Amanda Meneghin Pavarini 
+<s>- Amanda Meneghin Pavarini </s>
+
+
 
 - Bryan Henrique Gomes Rocha
 
-- Gabriel Toledo Duarte
+<s>- Gabriel Toledo Duarte</s>
 
 - Juliana Dantas Lisboa
 
