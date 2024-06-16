@@ -32,9 +32,11 @@
 
 *imagem a ser adicionada
 
-## Pista
+## Pistas
 
-*imagens a ser adicionadas
+- *imagem a ser adicionada
+- *imagem a ser adicionada
+- *imagem a ser adicionada
 
 
 # Fase 3
@@ -48,7 +50,9 @@
 
 ## Pista
 
-*imagens a ser adicionadas
+- *imagem a ser adicionada
+- *imagem a ser adicionada
+- *imagem a ser adicionada
 
 # Fase 4
 
