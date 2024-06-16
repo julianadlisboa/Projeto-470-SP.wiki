@@ -9,7 +9,7 @@
 
 - Juliana Dantas Lisboa
 
-## Novos integrantes/ Disigners dos personagens
+## Novos integrantes/ Designers dos personagens
 - Cauã Magalhães Leão 
 
 - Lucas Carvalho Meira
