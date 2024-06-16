@@ -35,3 +35,19 @@
 
 ## Fase 4
 - Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
+
+### Fase
+![Captura de tela 2024-06-16 183448](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/26a7366c-602f-495e-8faf-b3467998792e)
+
+### Pistas
+
+- Balde Virado
+![pista-balde virado](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/6390289d-2037-426c-9dcd-4c76f498460a)
+
+- Faca
+![pista-faca](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/618d2dd4-7fbf-4c74-ad84-e286d42b6a0f)
+
+- Tecido Rasgado
+![pista-teciso rasgado](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d88fca29-bac3-44e6-a90c-e584c92e012a)
+
+
