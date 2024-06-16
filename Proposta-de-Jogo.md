@@ -14,7 +14,7 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 ![8c0b0c86-9c8c-4c49-93fc-b8fc43715ac4](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/2ce2332a-321f-41bb-9489-0b053ba4764f)
 
-
+### d
 
 
 ## Fase 2: Bryan e Cauã M.
