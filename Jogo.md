@@ -7,6 +7,13 @@
 
 ![Captura de tela 2024-06-16 182410](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d00abb0a-ce63-411b-b91f-c2f9df74caa1)
 
+## Video ( Versão Inicial )
+
+
+https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0c89fccf-17a6-4627-b4bc-db5aaa7a9fba
+
+
+
 ## Pistas
 
 - Garrafa Quebrada
@@ -32,6 +39,9 @@
 
 *imagem a ser adicionada
 
+## Video ( Versão Inicial )
+a ser adicionado
+
 ## Pistas
 
 - *imagem a ser adicionada
@@ -48,6 +58,9 @@
 
 *imagem a ser adicionada
 
+## Video ( Versão Inicial )
+a ser adicionado
+
 ## Pista
 
 - *imagem a ser adicionada
@@ -59,8 +72,17 @@
 ## História
 - Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encontrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
 
+
 ## Fase
 ![Captura de tela 2024-06-16 183448](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/26a7366c-602f-495e-8faf-b3467998792e)
+
+
+## Video ( Versão Inicial )
+
+
+https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/1ae764e6-3771-4d9d-98d4-6df624e1daff
+
+
 
 ## Pistas
 
