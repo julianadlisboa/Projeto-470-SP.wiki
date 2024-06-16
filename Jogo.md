@@ -1,5 +1,11 @@
 # Fases
 ## Fase 1
+- Demonstra a proposta do jogo e traz a tona os assassinatos e o início da apresentação dos personagens principais e as possíveis vítimas. O delegado Toucinho passa um caso de assassinato para o detetive Sam Paolo, onde um casal de tatus (Sr e Sra Yoki) foram mortos no Beco do Batman, as vitimas estavam com diversas marcas de agressão e afogamento. As pistas encontradas serão: pelo de sagui. Local do crime: banheiro do bar
 ## Fase 2
+- Na fase dois com as pistas achadas na fase anterior Sam Paolo vai atrás de seu principal suspeito, um Sagui, conhecido como Saguitage o chefão dos saguis. Essa fase se passa na famosa cidade dos saguis (cidade da criança), que foi abandonada e se tornou atual base do bonde dos saguis, um grupo que está envolvido com alguns crimes, chegando lá nosso protagonista começa a investigar o local e recebe uma ligação de mais um assassinato, dessa vez no planetário.
+
 ## Fase 3
+- Sam Paolo descobre que os tatus eram especialistas em escavar segredos enterrados, e haviam descoberto algo crucial sobre o assassino antes de serem mortos. Ele encontra um mapa estelar elaborado por Fausto Bandeira, que indica um padrão estranho nas constelações, sugerindo locais específicos onde o assassino pode agir em seguida. Enquanto tenta decifrar o significado do mapa estelar, ele enfrenta desafios no próprio ambiente do planetário, incluindo  armadilhas e pistas falsas deixadas pelo assassino.
+
 ## Fase 4
+- Com as pistas do mapa estelar vemos que a próxima e última cena de assassinato vai ser no autódromo de interlagos, já no local Sam Paolo deve investigar uma cena de crime onde um Cachorro chamado Buck Senna foi encotrado em situação critica, aparentemente o assassino teve que sair as pressas, Sam consegue falar algumas palavras com Buck que fala sobre um cheiro forte de alcool. Essa pista nos faz novamente lembrar do Beco do batman, já está na hora de acabar com esse caso.
