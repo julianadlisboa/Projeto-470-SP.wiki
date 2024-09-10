@@ -7,10 +7,10 @@
 
 ![Captura de tela 2024-06-16 182410](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d00abb0a-ce63-411b-b91f-c2f9df74caa1)
 
-## Video ( Versão Inicial )
+## Video 
 
 
-https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0c89fccf-17a6-4627-b4bc-db5aaa7a9fba
+
 
 
 
@@ -39,7 +39,7 @@ https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0c89fccf-17a6-
 
 ![kidzania](https://github.com/user-attachments/assets/293e5e95-233d-4d29-bc92-ba39ac2c37b6)
 
-## Video ( Versão Inicial )
+## Video 
 a ser adicionado
 
 ## Pistas
@@ -61,7 +61,7 @@ a ser adicionado
 
 ![planetario](https://github.com/user-attachments/assets/c20cd035-a125-43c9-b9d7-4be3db9ec7ba)
 
-## Video ( Versão Inicial )
+## Video 
 a ser adicionado
 
 ## Pista
@@ -92,10 +92,10 @@ a ser adicionado
 ![Captura de tela 2024-06-16 183448](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/26a7366c-602f-495e-8faf-b3467998792e)
 
 
-## Video ( Versão Inicial )
+## Video 
 
 
-https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/1ae764e6-3771-4d9d-98d4-6df624e1daff
+
 
 
 
@@ -112,5 +112,17 @@ https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/1ae764e6-3771-
 - Tecido Rasgado
 
 ![pista-teciso rasgado](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d88fca29-bac3-44e6-a90c-e584c92e012a)
+
+# Fase 5-Final
+
+## História
+
+## Fase
+
+![crimeVF](https://github.com/user-attachments/assets/14c82df0-8714-4ca7-8e67-274765228ef5)
+![crimeFundoVF](https://github.com/user-attachments/assets/e03f3112-2a8e-488b-839a-fd55d4324cce)
+
+
+## Video
 
 
