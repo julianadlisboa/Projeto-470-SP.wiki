@@ -80,3 +80,8 @@
 - Uma Sucuri verde claro que exala um ar de independência, sua personalidade é de estar em prol da mudanças e liberdade. Sua vestimenta é um vestido da cor roxa escura bem confortável e misteriosa.
 
 ![tia su](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/581dba48-a57f-4941-909f-1c59d8ea990c)
+
+### Sucuri Fase final
+
+
+
