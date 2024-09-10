@@ -60,6 +60,9 @@
 
 ![toucinho](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/b3e814e4-4697-48ff-b53b-faee805ac447)
 
+### Toucinho Fase final
+
+![delegado_toucinho_costas-removebg-preview](https://github.com/user-attachments/assets/2072fed1-e981-401d-8d09-a681b8b7cef8)
 
 ## Rato - Mano Mouse 
 - (informante das ruas, fornece informações cruciais sobre os acontecimentos locais / -suspeito ) 
@@ -74,6 +77,9 @@
 
 ![buck senna](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0917f15b-5a5d-46a8-b7d3-4dc30f6521b3)
 
+### Buck Fase final
+
+![BuckVF-removebg-preview](https://github.com/user-attachments/assets/a5950081-8fa3-4cde-83b8-aa76c8a8a8ad)
 
 ## Sucuri - Rita Suculee 
 - (cantora / testemunha - suspeita)
@@ -84,4 +90,5 @@
 ### Sucuri Fase final
 
 
+![SucuriFinal-removebg-preview](https://github.com/user-attachments/assets/889432f5-5e60-49d1-b5a5-2146c6842971)
 
