@@ -44,10 +44,13 @@ a ser adicionado
 
 ## Pistas
 
-- *imagem a ser adicionada
-- *imagem a ser adicionada
-- *imagem a ser adicionada
+- Pano com veneno
 
+![pano](https://github.com/user-attachments/assets/beaf1af9-cb2a-46eb-8b95-6d3cc351b078)
+
+- Pegadas
+
+![pistaPegada](https://github.com/user-attachments/assets/a1e0c042-023b-4373-a6e7-ad8140d5f1bd)
 
 # Fase 3
 
@@ -56,16 +59,28 @@ a ser adicionado
 
 ## Fase
 
-*imagem a ser adicionada
+![planetario](https://github.com/user-attachments/assets/c20cd035-a125-43c9-b9d7-4be3db9ec7ba)
 
 ## Video ( Versão Inicial )
 a ser adicionado
 
 ## Pista
 
-- *imagem a ser adicionada
-- *imagem a ser adicionada
-- *imagem a ser adicionada
+- Planfleto Visualização
+
+![WhatsApp Image 2024-08-20 at 07 29 10 (convert io)](https://github.com/user-attachments/assets/4210dde4-0e16-47c0-8e60-2e3e9ce2ee2a)
+
+- Planfleto
+
+![pistaP](https://github.com/user-attachments/assets/a20dd98b-1379-4bba-ae31-47678dfe8d11)
+
+- Bloco de notas do Fausto
+
+![blocoFausto](https://github.com/user-attachments/assets/ae208bfa-2927-407d-a10b-9a1aaa2c054c)
+
+- Vassoura quebrada
+
+![pistaV](https://github.com/user-attachments/assets/5d42ada5-bc6f-4bcf-8c66-b6165ee9000b)
 
 # Fase 4
 
