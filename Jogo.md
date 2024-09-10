@@ -37,7 +37,7 @@ https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0c89fccf-17a6-
 
 ## Fase
 
-*imagem a ser adicionada
+![kidzania](https://github.com/user-attachments/assets/293e5e95-233d-4d29-bc92-ba39ac2c37b6)
 
 ## Video ( Versão Inicial )
 a ser adicionado
