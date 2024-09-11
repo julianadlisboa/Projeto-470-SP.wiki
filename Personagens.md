@@ -13,6 +13,9 @@
 
 ![sagui](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/70edd3b2-638f-4d79-84e5-58000e8dae72)
 
+### Saguitage Fase Final
+
+![Captura_de_tela_2024-09-11_080142-removebg-preview](https://github.com/user-attachments/assets/66dc3f12-78ea-4d32-a522-287790de6bac)
 
 ## Pombo - Richarlisson 
 - (ajudante do Sam Paolo / mensageiro, entrega mensagens e informações mais rápido - safe) 
@@ -36,6 +39,9 @@
 
 ![gata negrine](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d77ec0d1-ff7c-48da-bbe7-c168e0e30c07)
 
+### Gata Negrini Fase FInal
+
+![Captura_de_tela_2024-09-11_073151-removebg-preview](https://github.com/user-attachments/assets/19df1702-d0fb-427d-b333-f29cb9965a1b)
 
 ## Jabuti - Chico Jabuti 
 - (assassino, tem o objetivo de matar os animais / faxineiro - suspeito)
@@ -43,7 +49,9 @@
 
 ![chico](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/74cdc3d7-5ad6-433d-8e02-85687b499a6a)
 
+### Chico Fase Final
 
+![Captura_de_tela_2024-09-11_074315-removebg-preview](https://github.com/user-attachments/assets/d79af8f6-ab23-4964-ba42-95f4a130825e)
 
 ## Tatu - Sr e Sra Ikoy
 - (casal escavador, são especialistas em escavar informações enterradas e segredos ocultos, por isso são mortos - mortos)
@@ -60,7 +68,7 @@
 
 ![toucinho](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/b3e814e4-4697-48ff-b53b-faee805ac447)
 
-### Toucinho Fase final
+### Toucinho Fase Final
 
 ![delegado_toucinho_costas-removebg-preview](https://github.com/user-attachments/assets/2072fed1-e981-401d-8d09-a681b8b7cef8)
 
@@ -77,7 +85,7 @@
 
 ![buck senna](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0917f15b-5a5d-46a8-b7d3-4dc30f6521b3)
 
-### Buck Fase final
+### Buck Fase Final
 
 ![BuckVF-removebg-preview](https://github.com/user-attachments/assets/a5950081-8fa3-4cde-83b8-aa76c8a8a8ad)
 
@@ -87,7 +95,7 @@
 
 ![tia su](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/581dba48-a57f-4941-909f-1c59d8ea990c)
 
-### Sucuri Fase final
+### Sucuri Fase Final
 
 
 ![SucuriFinal-removebg-preview](https://github.com/user-attachments/assets/889432f5-5e60-49d1-b5a5-2146c6842971)
