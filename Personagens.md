@@ -59,6 +59,15 @@
 
 ![casal yoki](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/28861a4f-462a-4497-84ab-dce22859c983)
 
+### Silhueta do casal
+
+- Sr. Ikoy
+
+![Sr  Ikoy silhueta](https://github.com/user-attachments/assets/e5787b82-7748-4bae-9072-2c37b3c77a9e)
+
+- Sra. Ikoy
+
+![Sra  Ikoy silhueta](https://github.com/user-attachments/assets/0b2ff20f-06ef-4828-9a32-312f2c842783)
 
 # Extras
 
