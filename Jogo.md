@@ -5,7 +5,7 @@
 
 ## Fase
 
-![Captura de tela 2024-06-16 182410](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/d00abb0a-ce63-411b-b91f-c2f9df74caa1)
+![imagem fase 1](https://github.com/user-attachments/assets/34cc299a-87c3-4241-823f-62e8e41e6aa8)
 
 ## Video 
 
@@ -89,8 +89,8 @@ a ser adicionado
 
 
 ## Fase
-![Captura de tela 2024-06-16 183448](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/26a7366c-602f-495e-8faf-b3467998792e)
 
+![imagem fase 2](https://github.com/user-attachments/assets/edbdafae-33e3-45f3-bbb8-54fa3c72b169)
 
 ## Video 
 
