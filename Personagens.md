@@ -30,8 +30,11 @@
 - (rastreador / astrônomo, tem pistas de como encontrar o assassino até o autódromo por meio das constelações - morto )
 - Fausto Bandeira é bem enchidinho ele usa um monóculo e uma roupa bem trabalhada com bolsos cheios de blocos de anotações, ele usa um grande relógio no pulso direito com detalhes de coloração cinza sendo um personagem neutro que sempre ágil como alguém bem estável. 
 
-![fausto](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/f5983728-46cf-43a0-8fd3-dcb58bc3c878)
+![faustob-removebg-preview](https://github.com/user-attachments/assets/7aa33a2f-df02-4c4f-bf98-5e43e467c8c9)
 
+### Fausto sem o bloco de notas
+
+![faustoSB-removebg-preview](https://github.com/user-attachments/assets/a40c3c2c-acd6-4cc7-90f5-17737b0bca87)
 
 ## Gato Morisco - Gata Negrini 
 - (backing vocal / bartender / informante que sempre pede algo em troca por sua informações- suspeito)
@@ -93,6 +96,10 @@
 - É um cão muito famoso como piloto de F1 que é atacado durante a fase 4, ele usa jaquetas de corrida da cor vermelha, cor que representa sua personalidade corajosa e força de vontade.
 
 ![buck senna](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/0917f15b-5a5d-46a8-b7d3-4dc30f6521b3)
+
+### Buck Machucado
+
+![Buck Machucado](https://github.com/user-attachments/assets/64b93e05-65b0-45cc-a13e-9d81c5025448)
 
 ### Buck Fase Final
 
