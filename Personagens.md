@@ -6,6 +6,8 @@
 
 ![sao paolo](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/f6530fc6-6e82-4900-b5ba-92d73dd706d8)
 
+![Capturar-removebg-preview](https://github.com/user-attachments/assets/b5b8215e-f06c-469c-8cee-ce5b18b54df1)
+
 
 ## Sagui - Saguitage 
 - (dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito) 
