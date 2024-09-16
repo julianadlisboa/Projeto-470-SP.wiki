@@ -1,31 +1,41 @@
 # Imagens dos personagens no HUD
 
 ## Sam Paolo
-![HUD sam paolo](https://github.com/user-attachments/assets/c2c1cfcf-2bcf-41af-aa76-73baf02ccfc5)
+![HUD sam paolo](https://github.com/user-attachments/assets/5be64f03-36e1-4b04-a63b-7752486cbbef)
+
 
 ## Saguitage
-![HUD sagui](https://github.com/user-attachments/assets/9f1d59f2-c2e9-4123-abba-3c213654653b)
+![HUD sagui](https://github.com/user-attachments/assets/c604a63f-f4e2-4def-b381-5aaa01b8bb8a)
+
 
 ## Richarlisson
-![HUD richas](https://github.com/user-attachments/assets/2d150c84-d532-4c7f-80c6-b6418f5ada45)
+![HUD richas](https://github.com/user-attachments/assets/b094677e-a71e-4bf2-9d1e-eeb816311552)
+
 
 ## Fausto Bandeira
-![HUD fausto](https://github.com/user-attachments/assets/04b1aa13-0e89-41d0-b8b4-5ecf3916d623)
+![HUD fausto](https://github.com/user-attachments/assets/4009f12a-ac98-43c3-885b-4defad8a531c)
+
 
 ## Gata Negrini
-![HUD negrini](https://github.com/user-attachments/assets/a476e9c4-910d-4021-8c1a-78c8720fb6a6)
+![HUD negrini](https://github.com/user-attachments/assets/7b540c5b-3f2c-458f-9c18-3923a260301e)
+
 
 ## Chico Jabuti
-![HUD chico](https://github.com/user-attachments/assets/faa20433-4bfd-49f3-b027-031270a660d8)
+![HUD chico](https://github.com/user-attachments/assets/e8eb87fe-5acc-4921-ac2a-7dfe4c1260e9)
+
 
 ## Delegado Toucinho
-![HUD toucinho](https://github.com/user-attachments/assets/6b2cbf65-3c35-4a2d-a821-727998f44144)
+![HUD toucinho](https://github.com/user-attachments/assets/185fad24-db58-4e35-8783-d4849e705615)
+
 
 ## Mano Mouse
-![HUD mano mause](https://github.com/user-attachments/assets/735c7814-2960-4bc5-9dbf-f7669dde150b)
+![HUD mano mause](https://github.com/user-attachments/assets/2ceb98db-2c55-40f1-b3dd-d935ecfbaf32)
+
 
 ## Buck Senna
-![HUD buck ](https://github.com/user-attachments/assets/db6fdb2e-dd73-4b11-9ace-a5107fe4fefd)
+![HUD buck ](https://github.com/user-attachments/assets/99f5e9bc-dfd5-4675-a40a-c4a90d1011e6)
+
 
 ## Rita Suculee
-![HUD rita](https://github.com/user-attachments/assets/066654ef-0999-4dac-9458-8ea17fe4a766)
+![HUD rita](https://github.com/user-attachments/assets/7da1f0bd-c583-4830-a1d6-70644b95252d)
+
