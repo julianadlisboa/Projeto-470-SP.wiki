@@ -1,8 +1,8 @@
 # Imagens dos personagens no HUD
-
+- Apenas personagens com falas
 ## Sam Paolo
 ![HUD sam paolo](https://github.com/user-attachments/assets/5be64f03-36e1-4b04-a63b-7752486cbbef)
-- Apenas personagens com falas
+
 
 ## Saguitage
 ![HUD sagui](https://github.com/user-attachments/assets/c604a63f-f4e2-4def-b381-5aaa01b8bb8a)
