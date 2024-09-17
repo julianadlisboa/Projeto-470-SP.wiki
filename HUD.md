@@ -1,3 +1,12 @@
+# HUD
+## HUD Diálogo
+
+![HUD Dialogo (1)](https://github.com/user-attachments/assets/31b6141b-d94e-442b-b0bc-8b049d45a346)
+
+## HUD Itens/Inventário 
+![HUD Itens](https://github.com/user-attachments/assets/a0ad5053-a097-4df3-9bf3-250f130ec3ee)
+
+
 # Imagens dos personagens no HUD
 - Apenas personagens com falas
 ## Sam Paolo
