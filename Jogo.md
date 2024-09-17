@@ -29,12 +29,6 @@
 
 ![imagem fase 1](https://github.com/user-attachments/assets/34cc299a-87c3-4241-823f-62e8e41e6aa8)
 
-## Video 
-
-
-
-
-
 
 ## Pistas
 
@@ -61,8 +55,6 @@
 
 ![kidzania](https://github.com/user-attachments/assets/293e5e95-233d-4d29-bc92-ba39ac2c37b6)
 
-## Video 
-a ser adicionado
 
 ## Pistas
 
@@ -83,8 +75,7 @@ a ser adicionado
 
 ![planetario](https://github.com/user-attachments/assets/c20cd035-a125-43c9-b9d7-4be3db9ec7ba)
 
-## Video 
-a ser adicionado
+
 
 ## Pista
 
@@ -114,10 +105,6 @@ a ser adicionado
 
 ![imagem fase 2](https://github.com/user-attachments/assets/edbdafae-33e3-45f3-bbb8-54fa3c72b169)
 
-## Video 
-
-
-
 
 
 
@@ -143,8 +130,5 @@ a ser adicionado
 
 ![crimeVF](https://github.com/user-attachments/assets/14c82df0-8714-4ca7-8e67-274765228ef5)
 ![crimeFundoVF](https://github.com/user-attachments/assets/e03f3112-2a8e-488b-839a-fd55d4324cce)
-
-
-## Video
 
 
