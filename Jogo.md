@@ -1,3 +1,22 @@
+# Tutorial
+## História
+
+## Fase
+![beco vf](https://github.com/user-attachments/assets/ad4e72f5-55a1-411b-ac2c-92472872606d)
+
+## Pistas
+- Chave 
+![PistaTT Chave](https://github.com/user-attachments/assets/fb37cf4d-3b74-4f8c-8edd-942e791263c7)
+
+
+- Saco de lixo
+![PistaTT Saco de lixo](https://github.com/user-attachments/assets/0500cdf2-3fea-4d49-b87b-07316204504d)
+
+
+- Casca de banana
+![PistaTT CascaDeBanana](https://github.com/user-attachments/assets/957bc35c-c910-4d5d-8525-847f0be31e7e)
+
+
 # Fase 1
 
 ## História
