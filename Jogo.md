@@ -7,7 +7,7 @@
 ## Pistas
 - Chave 
 
-![PistaTT Chave](https://github.com/user-attachments/assets/fb37cf4d-3b74-4f8c-8edd-942e791263c7)
+![PistaTT Chave](https://github.com/user-attachments/assets/68d5f2fe-fa84-4692-860d-c429bdf955ef)
 
 
 - Saco de lixo
