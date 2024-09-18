@@ -29,6 +29,9 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
  
 ![8359782d-cac1-4fe9-b553-15b172db05a2](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/a945eaa7-e2bb-4f78-9079-3090e7ce7371)
 
+- Desenho Final
+
+![kidzania](https://github.com/user-attachments/assets/e13ca71d-a3be-4695-b31e-982a7d47aa22)
 
 
 ## Fase 3: Juliana e Lucas C.
@@ -37,6 +40,9 @@ Assassinatos em série começam a ocorrer em São Paulo o jogador deve desvendar
 
 ![3b223386-8dd1-45f9-8388-c7b472b0ca07](https://github.com/julianadlisboa/Projeto-470-SP/assets/128002239/08fc4395-febe-45dc-9449-dfdc01dde8b5)
 
+- Desenho Final
+
+![planetario](https://github.com/user-attachments/assets/3ba41aba-aa52-4864-a51f-b5de20f93472)
 
 
 
