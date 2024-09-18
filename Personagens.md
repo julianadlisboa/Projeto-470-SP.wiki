@@ -8,6 +8,8 @@
 
 ![Capturar-removebg-preview](https://github.com/user-attachments/assets/b5b8215e-f06c-469c-8cee-ce5b18b54df1)
 
+![sao paolo costas](https://github.com/user-attachments/assets/730f9143-5793-458a-8476-5f8cff18c46b)
+
 
 ## Sagui - Saguitage 
 - (dono da gangue / hacker, decifra códigos e tem acesso a todos da cidade - suspeito) 
