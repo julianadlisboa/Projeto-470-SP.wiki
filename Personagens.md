@@ -28,6 +28,7 @@
 
 ![richas](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/3c2fa2b0-8a34-456d-9666-6519765bc174)
 
+![richas lado esq](https://github.com/user-attachments/assets/d9807cb5-c125-473a-8282-e202427c768d)
 
 
 ## Tamanduá - Fausto Bandeira 
