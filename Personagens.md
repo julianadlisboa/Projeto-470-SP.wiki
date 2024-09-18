@@ -17,6 +17,8 @@
 
 ![sagui](https://github.com/julianadlisboa/Projeto-470-SP/assets/128614213/70edd3b2-638f-4d79-84e5-58000e8dae72)
 
+![sagui lado direito](https://github.com/user-attachments/assets/7634d1fb-ff66-4be3-9b8a-44fca9182ff8)
+
 ### Saguitage Fase Final
 
 ![Captura_de_tela_2024-09-11_080142-removebg-preview](https://github.com/user-attachments/assets/66dc3f12-78ea-4d32-a522-287790de6bac)
