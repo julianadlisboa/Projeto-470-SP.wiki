@@ -132,3 +132,14 @@
 ![crimeFundoVF](https://github.com/user-attachments/assets/e03f3112-2a8e-488b-839a-fd55d4324cce)
 
 
+# Scripts
+![image](https://github.com/user-attachments/assets/ed7ba94a-a859-4012-9c8e-11088549cbea)
+
+![image](https://github.com/user-attachments/assets/07c16da4-b969-4922-a34b-73748f2d7000)
+
+![image](https://github.com/user-attachments/assets/6ec16574-398e-4b94-8204-9c4024074dc7)
+
+![image](https://github.com/user-attachments/assets/79a42b2e-e26e-45ad-b734-8e48529a1280)
+
+![image](https://github.com/user-attachments/assets/e2d85c82-4a89-4610-9b0b-1cf5fbe4c019)
+
